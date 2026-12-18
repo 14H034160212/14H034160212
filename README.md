@@ -75,6 +75,8 @@ Qiming has given public guest talks and academic visit at <A href="https://youtu
 
 - [01 October 2026] A reasoning dataset submitted by **Qiming Bao** has been included in the <A href="https://arxiv.org/abs/2606.05405"><FONT face="Bitstream Vera Sans">Agents' Last Exam</FONT> Benchmark</A>.
 
+- [September 2026] Our paper (**Qiming Bao**, Qitong Cao, Ran Zhao, Han Dong, Zhi Lu) "FAITH-Manip: A Benchmark for Offline-to-Closed-Loop Evaluation of Imitation-Learning Robotic Manipulation Policies" has been accepted by the 3rd International Conference on Intelligent Systems and Robotics (CISR 2026).
+
 - [23 September 2026] A reasoning dataset submitted by **Qiming Bao** has been included in the <A href="https://arxiv.org/abs/2501.14249"><FONT face="Bitstream Vera Sans">Humanity's Last Exam</FONT> Benchmark</A>.
 
 <!-- - [09 July 2026] **Qiming Bao** achieved 1st place in Track 2 (MER-FG: Fine-grained Emotion Recognition) of the <A href="https://www.codabench.org/competitions/17196/#/results-tab"><FONT face="Bitstream Vera Sans">MER2026 Challenge</FONT></A>, organized in conjunction with ACM Multimedia 2026.-->
